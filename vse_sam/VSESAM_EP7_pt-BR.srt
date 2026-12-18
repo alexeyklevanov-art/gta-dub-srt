@@ -44,7 +44,7 @@ Um, dois, três, quatro, cinco.
 
 12
 00:00:48,010 --> 00:00:50,230
-Vamos comparar com a cenoura da tia Zóia.
+Vamos comparar com a cenoura da tia Zoe.
 
 13
 00:00:57,580 --> 00:00:59,540
@@ -148,7 +148,7 @@ Ser fazendeiro dá muito trabalho.
 
 38
 00:02:20,270 --> 00:02:21,990
-Cenoura da tia Zóia.
+Cenoura da tia Zoe.
 
 39
 00:02:24,830 --> 00:02:25,570

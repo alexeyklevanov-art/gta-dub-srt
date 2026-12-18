@@ -44,7 +44,7 @@ Uno, dos, tres, cuatro, cinco.
 
 12
 00:00:48,010 --> 00:00:50,230
-Vamos a compararla con la de tía Zoya.
+Vamos a compararla con la de tía Zoe.
 
 13
 00:00:57,580 --> 00:00:59,540
@@ -148,7 +148,7 @@ Ser granjero es mucho trabajo.
 
 38
 00:02:20,270 --> 00:02:21,990
-Zanahorias de tía Zoya.
+Zanahorias de tía Zoe.
 
 39
 00:02:24,830 --> 00:02:25,570
