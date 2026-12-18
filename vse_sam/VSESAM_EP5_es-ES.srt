@@ -1,0 +1,231 @@
+1
+00:00:00,100 --> 00:00:01,490
+Sigo en el trabajo.
+
+2
+00:00:02,080 --> 00:00:03,990
+Mamá viene a comer en una hora.
+
+3
+00:00:04,080 --> 00:00:04,930
+¿En una hora?
+
+4
+00:00:05,390 --> 00:00:06,030
+¿La abuela?
+
+5
+00:00:06,130 --> 00:00:07,380
+Dale de comer, porfa.
+
+6
+00:00:07,500 --> 00:00:08,150
+¡Besos!
+
+7
+00:00:11,320 --> 00:00:13,340
+Haré pasta con salchichas.
+
+8
+00:00:13,390 --> 00:00:14,670
+¿Salchichas a la abuela?
+
+9
+00:00:14,800 --> 00:00:16,180
+La abuela prefiere sopa.
+
+10
+00:00:20,580 --> 00:00:22,020
+¡Hoy soy cocinero!
+
+11
+00:00:22,440 --> 00:00:23,620
+¡Haré sopa!
+
+12
+00:00:24,050 --> 00:00:24,480
+¿Tú?
+
+13
+00:00:29,260 --> 00:00:30,340
+¿Más patatas?
+
+14
+00:00:30,520 --> 00:00:32,870
+¡Venga! ¡Cuantas más, más rica!
+
+15
+00:00:38,710 --> 00:00:40,250
+¡Ahora, al fuego!
+
+16
+00:00:40,280 --> 00:00:41,070
+¡Para, para, para!
+
+17
+00:00:41,650 --> 00:00:42,780
+¿Sopa con tierra?
+
+18
+00:00:43,120 --> 00:00:44,060
+Y con sal.
+
+19
+00:00:44,810 --> 00:00:45,920
+Vamos con Arsén.
+
+20
+00:00:46,080 --> 00:00:47,550
+Tiene un café en el patio.
+
+21
+00:00:50,770 --> 00:00:52,430
+Bueno, joven cocinero.
+
+22
+00:00:52,580 --> 00:00:54,210
+¡Hice sopa! Casi.
+
+23
+00:00:54,600 --> 00:00:56,060
+No se empieza por la olla.
+
+24
+00:00:56,180 --> 00:00:56,840
+Ven.
+
+25
+00:01:00,370 --> 00:01:02,240
+Sin delantal no hay cocinero.
+
+26
+00:01:02,460 --> 00:01:03,350
+¡Soy cocinero!
+
+27
+00:01:05,380 --> 00:01:07,160
+Regla uno: lavarse las manos.
+
+28
+00:01:07,350 --> 00:01:09,160
+Con jabón, contando hasta veinte.
+
+29
+00:01:09,170 --> 00:01:10,370
+¡Uno, dos, tres, cuatro!
+
+30
+00:01:10,380 --> 00:01:13,310
+Despacio. Uno, dos, tres.
+
+31
+00:01:14,200 --> 00:01:15,920
+Luego lavamos la verdura.
+
+32
+00:01:16,980 --> 00:01:19,530
+El cuchillo y el fuego son cosa de mayores.
+
+33
+00:01:19,600 --> 00:01:21,000
+¿Y lo mío?
+
+34
+00:01:21,260 --> 00:01:23,370
+Y tú te encargas de los cuencos.
+
+35
+00:01:27,730 --> 00:01:30,040
+Lo hemos cortado y repartido todo.
+
+36
+00:01:30,470 --> 00:01:31,990
+Cada cosa en su sitio.
+
+37
+00:01:32,000 --> 00:01:33,620
+¡Donut, tú no eres verdura!
+
+38
+00:01:33,930 --> 00:01:35,050
+Ahora, por orden.
+
+39
+00:01:35,140 --> 00:01:36,900
+Lo que tarda más, va primero.
+
+40
+00:01:36,910 --> 00:01:38,960
+¡Patatas! ¡Zanahorias!
+
+41
+00:01:39,000 --> 00:01:41,590
+Luego la cebolla, y las hierbas al final.
+
+42
+00:01:41,700 --> 00:01:43,240
+¡Como la fila del cole!
+
+43
+00:01:44,350 --> 00:01:45,680
+Una pizca de sal.
+
+44
+00:01:46,060 --> 00:01:46,890
+Así.
+
+45
+00:01:49,460 --> 00:01:51,420
+Y yo, medio paquete.
+
+46
+00:01:52,300 --> 00:01:53,810
+Se prueba con cuchara limpia.
+
+47
+00:01:53,840 --> 00:01:56,000
+Una cuchara, una probada.
+
+48
+00:01:56,570 --> 00:01:57,260
+¡Rico!
+
+49
+00:01:57,920 --> 00:01:59,380
+Ahora eres cocinero.
+
+50
+00:01:59,440 --> 00:02:01,260
+¡Una cuchara, una probada!
+
+51
+00:02:02,030 --> 00:02:05,170
+Patatas, luego zanahorias, luego cebolla.
+
+52
+00:02:05,430 --> 00:02:06,470
+¡Hierbas al final!
+
+53
+00:02:06,660 --> 00:02:07,520
+¡Sí, chef!
+
+54
+00:02:08,670 --> 00:02:09,620
+¡Mmm!
+
+55
+00:02:12,160 --> 00:02:13,470
+¿Qué es este olor?
+
+56
+00:02:13,480 --> 00:02:14,980
+¡Tom ha hecho sopa!
+
+57
+00:02:15,250 --> 00:02:17,220
+¡Papá y yo! ¡Yo era el jefe!
+
+58
+00:02:20,570 --> 00:02:23,040
+¡Oh! ¿Puedo repetir?
