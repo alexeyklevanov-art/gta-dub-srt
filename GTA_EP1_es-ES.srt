@@ -143,6 +143,6 @@ Vete a casa. Compra la leche.
 ¡Enhorabuena!
 
 37
-00:04:03,950 --> 00:04:04,950
+00:04:03,950 --> 00:04:04,761
 Gracias.
 
